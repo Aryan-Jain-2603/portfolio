@@ -18,7 +18,7 @@ const About = () => {
           <h2 className="text-3xl md:text-4xl font-bold mb-8">About</h2>
           
           <p className="text-lg text-secondary dark:text-gray-400 max-w-readable leading-relaxed mb-8">
-            I'm a Bengaluru-based CSE student (CGPA 9.2) who enjoys building practical 
+            I'm a Bengaluru-based CSE student (CGPA 8.5) who enjoys building practical 
             web apps—things people use. I like clean UI, readable code, and building 
             projects that ship. I care about performance, accessibility, and creating 
             small tools that solve everyday problems.

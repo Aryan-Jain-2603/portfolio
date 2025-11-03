@@ -21,7 +21,7 @@ const Projects = () => {
         'Integrated Razorpay to automate split payments and handle transactions',
         'Built matching logic to connect users sharing the same subscriptions'
       ],
-      github: 'https://github.com/ManthanPadalia',
+      github: 'https://github.com/Aryan-Jain-2603/SubSplit',
       demo: null
     }
   ];

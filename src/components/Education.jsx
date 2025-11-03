@@ -36,7 +36,7 @@ const Education = () => {
                 </span>
               </div>
               <p className="text-secondary dark:text-gray-400">
-                CGPA: <span className="font-semibold text-accent">9.2</span>
+                CGPA: <span className="font-semibold text-accent">8.5</span>
               </p>
             </div>
 
